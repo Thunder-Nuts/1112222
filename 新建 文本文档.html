@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Recycling | Easy & Responsible Waste Recycling</title>
+  <!-- 引入外部资源 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- 主题配色配置 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2E7D32',
+            secondary: '#81C784',
+            accent: '#FF9800',
+            dark: '#1B261C',
+            light: '#F5F9F5',
+          },
+          fontFamily: {
+            inter: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  <!-- 自定义动画 -->
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .animate-fade-up {
+        animation: fade-up 0.7s ease forwards;
+        opacity: 0;
+      }
+      @keyframes fade-up {
+        0% {
+          opacity: 0;
+          transform: translateY(25px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+  </style>
+  <!-- 字体引入 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-inter bg-white text-dark overflow-x-hidden">
+  <!-- 导航栏 -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-4 bg-white/90 backdrop-blur-sm shadow-sm">
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <nav class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-xl">
+            G
+          </div>
+          <span class="text-xl font-bold text-primary">Green Recycling</span>
+        </a>
+
+        <!-- 桌面端导航 -->
+        <ul class="hidden lg:flex items-center gap-8">
+          <li><a href="#home" class="font-medium text-primary hover:text-primary/80 transition-colors">Home</a></li>
+          <li><a href="#services" class="font-medium text-dark/80 hover:text-primary transition-colors">Services</a></li>
+          <li><a href="#how-it-works" class="font-medium text-dark/80 hover:text-primary transition-colors">How It Works</a></li>
+          <li><a href="#about" class="font-medium text-dark/80 hover:text-primary transition-colors">About</a></li>
+          <li><a href="#faqs" class="font-medium text-dark/80 hover:text-primary transition-colors">FAQs</a></li>
+          <li><a href="#contact" class="font-medium text-dark/80 hover:text-primary transition-colors">Contact</a></li>
+        </ul>
+
+        <!-- CTA按钮 -->
+        <a href="#quote" class="px-5 py-2.5 rounded-full bg-accent text-white font-medium hover:bg-accent/90 transition-all shadow-lg shadow-accent/20">
+          Get a Free Quote
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 英雄区 -->
+  <section id="home" class="pt-36 pb-20 relative overflow-hidden bg-light">
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-br from-primary/5 to-secondary/5 rounded-bl-[120px] -z-10"></div>
+    
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- 左侧文字 -->
+        <div class="space-y-6 animate-fade-up" style="animation-delay: 0.2s">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary font-medium text-sm">
+            Local Trusted Recycling Service
+          </span>
+          <h1 class="text-[clamp(2.5rem,5vw,3.8rem)] font-bold leading-[1.1] text-dark">
+            Simple Green Recycling For Your Home & Business
+          </h1>
+          <p class="text-lg text-dark/70 leading-relaxed max-w-xl">
+            No hard work, no confusing rules. Schedule a pickup, and we'll handle the rest - for a cleaner planet.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#pickup" class="px-8 py-3.5 rounded-full bg-primary text-white font-semibold hover:bg-primary/90 transition-all shadow-xl shadow-primary/20 hover:-translate-y-1">
+              Schedule a Pickup
+            </a>
+            <a href="#services" class="px-8 py-3.5 rounded-full border border-dark/10 bg-white text-dark font-semibold hover:border-primary hover:text-primary transition-all hover:-translate-y-1">
+              Our Services
+            </a>
+          </div>
+          <!-- 信任标识 -->
+          <div class="pt-4">
+            <div class="flex items-center gap-1 text-yellow-500 mb-2">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span class="text-dark font-medium ml-1">4.8/5</span>
+            </div>
+            <p class="text-sm text-dark/60">Trusted by 10,000+ happy customers</p>
+          </div>
+        </div>
+
+        <!-- 右侧主视觉 -->
+        <div class="relative animate-fade-up" style="animation-delay: 0.4s">
+          <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl shadow-primary/15">
+            <img src="https://picsum.photos/id/1059/1200/900" alt="Green Recycling truck picking up waste" class="w-full h-full object-cover">
+            <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm rounded-xl p-4 shadow-lg">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                  <i class="fa-solid fa-check-circle"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark">95% of Waste Recycled</h4>
+                  <p class="text-sm text-dark/70">We keep waste out of landfills</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心优势（精简版） -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">Why Choose Green Recycling</h2>
+        <p class="text-dark/70 text-lg">Easy, reliable recycling for everyone</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-light p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-2xl mb-4 group-hover:bg-primary group-hover:text-white transition-all">
+            <i class="fa-solid fa-truck"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Free At-Home Pickup</h3>
+          <p class="text-dark/70">We come to your home or office, on your schedule.</p>
+        </div>
+        <div class="bg-light p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-2xl mb-4 group-hover:bg-primary group-hover:text-white transition-all">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">100% Eco-Friendly</h3>
+          <p class="text-dark/70">We recycle 95% of waste, protecting our planet.</p>
+        </div>
+        <div class="bg-light p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-2xl mb-4 group-hover:bg-primary group-hover:text-white transition-all">
+            <i class="fa-solid fa-dollar-sign"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">No Hidden Fees</h3>
+          <p class="text-dark/70">Clear, upfront pricing, no surprise charges.</p>
+        </div>
+        <div class="bg-light p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary text-2xl mb-4 group-hover:bg-primary group-hover:text-white transition-all">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">On-Time Service</h3>
+          <p class="text-dark/70">We show up when we say we will, no waiting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务板块（精简版） -->
+  <section id="services" class="py-16 bg-light">
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">Our Recycling Services</h2>
+        <p class="text-dark/70 text-lg">We handle all types of waste for you</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all">
+          <img src="https://picsum.photos/id/1048/600/400" alt="Residential Recycling" class="w-full h-40 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-bold mb-2">Residential Recycling</h3>
+            <p class="text-dark/70 mb-3">For homes and apartments, weekly or one-time pickup.</p>
+            <a href="#" class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all">
+          <img src="https://picsum.photos/id/1031/600/400" alt="Commercial Recycling" class="w-full h-40 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-bold mb-2">Commercial Recycling</h3>
+            <p class="text-dark/70 mb-3">For offices, shops and restaurants, custom business plans.</p>
+            <a href="#" class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all">
+          <img src="https://picsum.photos/id/1033/600/400" alt="E-Waste Recycling" class="w-full h-40 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-bold mb-2">E-Waste Recycling</h3>
+            <p class="text-dark/70 mb-3">For old phones, computers and TVs, safe disposal.</p>
+            <a href="#" class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all">
+          <img src="https://picsum.photos/id/153/600/400" alt="Scrap Metal Recycling" class="w-full h-40 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-bold mb-2">Scrap Metal Recycling</h3>
+            <p class="text-dark/70 mb-3">For steel, aluminum and copper, we pay for your scrap.</p>
+            <a href="#" class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 操作流程（精简版） -->
+  <section id="how-it-works" class="py-16 bg-white">
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">4 Simple Steps To Recycle</h2>
+        <p class="text-dark/70 text-lg">No hassle, we do all the hard work</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="text-center relative">
+          <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary text-2xl font-bold mx-auto mb-5">1</div>
+          <h3 class="text-xl font-bold mb-2">Schedule Pickup</h3>
+          <p class="text-dark/70">Book online, pick a time that works for you.</p>
+          <div class="hidden lg:block absolute top-8 left-[70%] w-full h-[2px] bg-primary/20 -z-10"></div>
+        </div>
+        <div class="text-center relative">
+          <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary text-2xl font-bold mx-auto mb-5">2</div>
+          <h3 class="text-xl font-bold mb-2">We Collect Waste</h3>
+          <p class="text-dark/70">Our team picks up your recyclables at your door.</p>
+          <div class="hidden lg:block absolute top-8 left-[70%] w-full h-[2px] bg-primary/20 -z-10"></div>
+        </div>
+        <div class="text-center relative">
+          <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary text-2xl font-bold mx-auto mb-5">3</div>
+          <h3 class="text-xl font-bold mb-2">We Sort & Recycle</h3>
+          <p class="text-dark/70">We handle sorting and responsible recycling.</p>
+          <div class="hidden lg:block absolute top-8 left-[70%] w-full h-[2px] bg-primary/20 -z-10"></div>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-white text-2xl font-bold mx-auto mb-5">4</div>
+          <h3 class="text-xl font-bold mb-2">Get Your Report</h3>
+          <p class="text-dark/70">See how you helped protect the planet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们（精简版） -->
+  <section id="about" class="py-16 bg-light">
+    <div class="container mx-auto px-6 lg:px-12 max-w-3xl text-center">
+      <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">About Green Recycling</h2>
+      <p class="text-dark/70 text-lg leading-relaxed mb-4">
+        We are a local, professional recycling company dedicated to making waste disposal simple, accessible, and eco-friendly for every home and business.
+      </p>
+      <p class="text-dark/70 text-lg leading-relaxed">
+        With years of industry experience, we are committed to reducing landfill waste and building a greener community through responsible recycling practices.
+      </p>
+    </div>
+  </section>
+
+  <!-- 用户评价（精简版） -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">What Our Customers Say</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div class="bg-light p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all">
+          <div class="text-yellow-500 flex gap-1 mb-5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-dark/80 leading-relaxed mb-6">
+            Green Recycling makes recycling so easy! I used to struggle to get bins to the dump, now they come to my house every week. Great service, friendly team.
+          </p>
+          <div class="flex items-center gap-4">
+            <img src="https://picsum.photos/id/1027/100/100" alt="Customer" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h4 class="font-bold">Sarah M.</h4>
+              <p class="text-sm text-dark/60">Homeowner</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-light p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all">
+          <div class="text-yellow-500 flex gap-1 mb-5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-dark/80 leading-relaxed mb-6">
+            We use Green Recycling for our office. Their commercial plan is perfect for our small business, pricing is fair, and they are always on time.
+          </p>
+          <div class="flex items-center gap-4">
+            <img src="https://picsum.photos/id/1012/100/100" alt="Customer" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h4 class="font-bold">Mark T.</h4>
+              <p class="text-sm text-dark/60">Small Business Owner</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA转化区 -->
+  <section id="quote" class="py-20 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-primary to-primary/80 -z-10"></div>
+    <div class="absolute top-0 left-0 w-full h-full bg-[url('https://picsum.photos/id/1043/1920/1080')] bg-cover bg-center opacity-10 -z-10"></div>
+    
+    <div class="container mx-auto px-6 lg:px-12 max-w-4xl text-center">
+      <h2 class="text-[clamp(2rem,4vw,3rem)] font-bold text-white mb-6 leading-tight">
+        Ready to Start Recycling the Easy Way?
+      </h2>
+      <p class="text-white/80 text-lg mb-8 max-w-2xl mx-auto">
+        Join thousands of happy customers. Get 10% off your first service when you book today.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#pickup" class="px-8 py-4 rounded-full bg-white text-primary font-bold text-lg hover:bg-white/90 transition-all shadow-xl hover:-translate-y-1">
+          Schedule My Pickup
+        </a>
+        <a href="#contact" class="px-8 py-4 rounded-full border border-white bg-transparent text-white font-bold text-lg hover:bg-white/10 transition-all hover:-translate-y-1">
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ（精简版） -->
+  <section id="faqs" class="py-16 bg-white">
+    <div class="container mx-auto px-6 lg:px-12 max-w-4xl">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-5">
+        <div class="bg-light rounded-xl p-6">
+          <h4 class="text-xl font-bold mb-2">What items can I recycle?</h4>
+          <p class="text-dark/70">We accept paper, plastic, glass, metal, electronics, furniture and most household waste. We do not accept hazardous materials like chemicals.</p>
+        </div>
+        <div class="bg-light rounded-xl p-6">
+          <h4 class="text-xl font-bold mb-2">How much does the service cost?</h4>
+          <p class="text-dark/70">Pricing depends on waste amount and service type. We offer free, no-obligation quotes, with no hidden fees.</p>
+        </div>
+        <div class="bg-light rounded-xl p-6">
+          <h4 class="text-xl font-bold mb-2">Do I need to sort my waste?</h4>
+          <p class="text-dark/70">No, you don't! We handle all sorting at our facility. Just put your waste in the bin, and we'll take care of the rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-dark text-white pt-16 pb-8">
+    <div class="container mx-auto px-6 lg:px-12 max-w-7xl">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <!-- 公司信息 -->
+        <div>
+          <div class="flex items-center gap-2 mb-6">
+            <div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-primary font-bold text-xl">
+              G
+            </div>
+            <span class="text-xl font-bold text-white">Green Recycling</span>
+          </div>
+          <p class="text-white/70 mb-6 leading-relaxed">
+            Making recycling simple for everyone, while protecting our planet for future generations.
+          </p>
+          <!-- 国内社交图标 -->
+          <div class="flex items-center gap-4">
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-all">
+              <i class="fa-brands fa-weixin"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-all">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-all">
+              <i class="fa-brands fa-bilibili"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-all">
+              <i class="fa-brands fa-weibo"></i>
+            </a>
+          </div>
+        </div>
+        <!-- 服务链接 -->
+        <div>
+          <h4 class="text-lg font-bold mb-6">Our Services</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-white/70 hover:text-white transition-colors">Residential Recycling</a></li>
+            <li><a href="#" class="text-white/70 hover:text-white transition-colors">Commercial Recycling</a></li>
+            <li><a href="#" class="text-white/70 hover:text-white transition-colors">E-Waste Recycling</a></li>
+            <li><a href="#" class="text-white/70 hover:text-white transition-colors">Scrap Metal Recycling</a></li>
+          </ul>
+        </div>
+        <!-- 快速链接 -->
+        <div>
+          <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="#home" class="text-white/70 hover:text-white transition-colors">Home</a></li>
+            <li><a href="#about" class="text-white/70 hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#how-it-works" class="text-white/70 hover:text-white transition-colors">How It Works</a></li>
+            <li><a href="#faqs" class="text-white/70 hover:text-white transition-colors">FAQs</a></li>
+          </ul>
+        </div>
+        <!-- 联系信息（已添加管理团队名字） -->
+        <div id="contact">
+          <h4 class="text-lg font-bold mb-6">Contact Us</h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-user text-primary mt-1"></i>
+              <span class="text-white/70">Primary Contacts: Shin Hou, Yijun Qin</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-location-dot text-primary mt-1"></i>
+              <span class="text-white/70">123 Green Street, Eco City, CA 90210, USA</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-phone text-primary mt-1"></i>
+              <span class="text-white/70">+1 (555) 123-4567</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-envelope text-primary mt-1"></i>
+              <span class="text-white/70">info@greenrecycling.com</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-clock text-primary mt-1"></i>
+              <span class="text-white/70">Mon-Fri: 7AM-7PM, Sat: 8AM-4PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- 版权信息 -->
+      <div class="border-t border-white/10 pt-8">
+        <div class="flex flex-wrap justify-between items-center gap-4">
+          <p class="text-white/50 text-sm">© 2024 Green Recycling. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <a href="#" class="text-white/50 text-sm hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" class="text-white/50 text-sm hover:text-white transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 导航栏滚动效果 -->
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      window.scrollY > 50 ? navbar.classList.add('py-3', 'shadow-md') : navbar.classList.remove('py-3', 'shadow-md');
+    });
+
+    // 动画触发
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.animate-fade-up').forEach(el => el.style.opacity = '1');
+    });
+  </script>
+</body>
+</html>
